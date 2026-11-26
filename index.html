@@ -1,0 +1,630 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Charlotte Esthétique — Esthéticienne à domicile dans l'Oise (60)</title>
+<meta name="description" content="Soins du visage et du corps, soins énergétiques, massages, Soin Papouilles, épilations et maquillages à domicile dans l'Oise : les soins, les tarifs et la réservation en message.">
+<meta name="theme-color" content="#FAF4EC">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%232E1A26'/%3E%3Cg fill='none' stroke='%23F4DDD8' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M20 50Q24 28 44 12'/%3E%3Cpath d='M24 40l-9-3M27 33l-10-5M31 27l-9-7M36 21l-7-8M25 41l10 2M29 34l11 1M33 28l11-1M38 22l9-3'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivoire:#FAF4EC;--blanc:#FFFBF6;--lin:#F1E6DA;--poudre:#F4DDD8;--petale:#E9BFC0;
+  --framboise:#B0375B;--prune:#7C2443;--aubergine:#2E1A26;--encre:#2A1822;
+  --sauge:#AEBFA8;--mousse:#5E7463;--or:#BF9A5A;
+  --serif:"Fraunces","Times New Roman",serif;--sans:"DM Sans",system-ui,sans-serif;
+  --pad:clamp(20px,5vw,72px);--max:1220px;--e:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--ivoire);color:var(--encre);font-size:17px;line-height:1.6;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+ul,ol{list-style:none}
+:focus-visible{outline:2px solid var(--framboise);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3{font-family:var(--serif);font-weight:300;letter-spacing:-.02em;line-height:1.04}
+h1 em,h2 em,h3 em{font-style:italic;font-weight:300;color:var(--framboise)}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--prune);font-weight:500}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--or)}
+
+/* bandeau maquette */
+.demo{background:var(--aubergine);color:#DCC6CC;font-size:12.5px;letter-spacing:.05em;text-align:center;padding:8px 14px}
+.demo b{color:var(--blanc);font-weight:500}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(250,244,236,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.nav.on{border-color:rgba(46,26,38,.12);box-shadow:0 10px 30px -24px rgba(46,26,38,.6)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.brand{display:flex;align-items:baseline;gap:10px;white-space:nowrap}
+.brand em{font-family:var(--serif);font-style:italic;font-weight:400;font-size:29px;line-height:1;letter-spacing:-.02em}
+.brand span{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--prune)}
+.links{display:flex;gap:30px;font-size:14.5px}
+.links a{position:relative;padding:6px 0}
+.links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--framboise);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--e)}
+.links a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:999px;font-size:14.5px;font-weight:500;letter-spacing:.02em;transition:transform .25s,background .25s,color .25s,box-shadow .25s,border-color .25s;white-space:nowrap}
+.btn svg{width:17px;height:17px;flex:none}
+.btn.full{background:var(--framboise);color:var(--blanc)}
+.btn.full:hover{background:var(--prune);transform:translateY(-2px);box-shadow:0 16px 28px -18px rgba(124,36,67,.95)}
+.btn.line{border:1px solid rgba(46,26,38,.32)}
+.btn.line:hover{border-color:var(--aubergine);background:var(--aubergine);color:var(--blanc)}
+.btn.pale{background:var(--blanc);color:var(--aubergine)}
+.btn.pale:hover{background:var(--poudre);transform:translateY(-2px)}
+
+/* apparitions */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s var(--e) var(--t,0s),transform .8s var(--e) var(--t,0s)}
+.rv.in{opacity:1;transform:none}
+
+/* hero */
+.hero{position:relative;padding:clamp(34px,6vw,80px) 0 clamp(50px,7vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(28px,5vw,76px);align-items:center}
+.hero h1{font-size:clamp(2.9rem,7.1vw,6.1rem);margin:22px 0 24px}
+.hero h1 em{display:block}
+.hero p.lead{font-size:clamp(1.04rem,1.35vw,1.2rem);max-width:33em;color:#4D3541}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.faits{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:10px 34px;margin-top:44px;padding-top:24px;border-top:1px solid rgba(46,26,38,.14)}
+.faits li{font-size:13.5px;color:#5B4350;line-height:1.35}
+.faits b{display:block;font-family:var(--serif);font-weight:400;font-size:1.32rem;color:var(--encre);letter-spacing:-.01em}
+
+.art{position:relative;aspect-ratio:13/16;max-width:520px;width:100%;justify-self:end}
+.arche{position:absolute;inset:0;border-radius:260px 260px 26px 26px;background:
+  radial-gradient(120% 70% at 78% 12%,#FFF3EA 0,rgba(255,243,234,0) 60%),
+  linear-gradient(168deg,#F7E3DC 0,#EFC9C8 55%,#E3AEB6 100%);overflow:hidden}
+.arche::after{content:"";position:absolute;inset:14px;border-radius:246px 246px 16px 16px;border:1px solid rgba(255,251,246,.75)}
+.art svg.plume{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke-linecap:round}
+.plume .axe{stroke:var(--or);stroke-width:2.4}
+.plume .b{stroke:var(--prune);stroke-width:1.15;opacity:.82}
+.plume .b.c2{stroke:var(--framboise);opacity:.55}
+.plume .b,.plume .axe{stroke-dasharray:1;stroke-dashoffset:1;animation:trace 1.1s var(--e) forwards;animation-delay:var(--d,0ms)}
+.plume .perle{fill:var(--blanc);stroke:var(--or);stroke-width:2}
+@keyframes trace{to{stroke-dashoffset:0}}
+.puce{position:absolute;background:var(--blanc);border-radius:16px;padding:12px 16px;box-shadow:0 22px 40px -26px rgba(46,26,38,.55);font-size:13px;line-height:1.3;animation:flotte 7s ease-in-out infinite}
+.puce b{display:block;font-family:var(--serif);font-weight:400;font-size:1.12rem;letter-spacing:-.01em}
+.puce small{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--framboise);font-weight:600}
+.puce.p1{left:-22px;top:23%}
+.puce.p2{right:-14px;bottom:13%;animation-delay:-3.5s}
+@keyframes flotte{50%{transform:translateY(-9px)}}
+
+/* sections */
+section{padding:clamp(60px,8vw,118px) 0}
+.tete{display:grid;grid-template-columns:1fr auto;gap:22px 40px;align-items:end;margin-bottom:clamp(28px,4vw,50px)}
+.tete h2{font-size:clamp(2.1rem,4.6vw,3.75rem);margin-top:16px}
+.tete h2 em{display:block}
+.tete p{max-width:26em;color:#56404B;font-size:1rem}
+
+/* durées */
+.temps{background:var(--blanc);border-top:1px solid rgba(46,26,38,.08);border-bottom:1px solid rgba(46,26,38,.08)}
+.durees{display:flex;gap:10px;flex-wrap:wrap}
+.durees button{padding:13px 22px;border-radius:999px;border:1px solid rgba(46,26,38,.2);font-size:15px;font-weight:500;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.durees button:hover{border-color:var(--framboise);transform:translateY(-2px)}
+.durees button[aria-selected="true"]{background:var(--aubergine);border-color:var(--aubergine);color:var(--blanc)}
+.soins{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.soin{position:relative;display:flex;flex-direction:column;background:var(--ivoire);border-radius:22px;padding:26px 26px 22px;min-height:236px;border:1px solid rgba(46,26,38,.07);transition:transform .45s var(--e),box-shadow .45s var(--e),background .3s;animation:pose .55s var(--e) both;animation-delay:var(--d,0ms)}
+.soin:hover{transform:translateY(-6px);box-shadow:0 30px 44px -34px rgba(46,26,38,.6);background:#FFF}
+@keyframes pose{from{opacity:0;transform:translateY(14px)}}
+.soin .cat{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mousse);font-weight:600}
+.soin h3{font-size:1.62rem;margin:12px 0 10px;font-weight:400}
+.soin p{font-size:14.5px;color:#5B4350;line-height:1.5}
+.soin .bas{margin-top:auto;padding-top:18px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.soin .prix{font-family:var(--serif);font-size:2.15rem;line-height:1;font-weight:300}
+.soin .prix small{font-size:1rem;margin-left:3px}
+.soin .dur{font-size:13px;color:#6B5560}
+.soin a{font-size:13.5px;font-weight:600;color:var(--framboise);display:inline-flex;align-items:center;gap:6px}
+.soin a::after{content:"→";transition:transform .3s var(--e)}
+.soin:hover a::after{transform:translateX(4px)}
+.compte{margin-top:22px;font-size:13.5px;color:#6B5560}
+
+/* papouilles */
+.pap{background:var(--aubergine);color:#EBDCE0;position:relative;overflow:hidden}
+.pap .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.pap h2{font-size:clamp(2.3rem,5.2vw,4.3rem);color:var(--blanc);margin:18px 0 20px}
+.pap h2 em{color:var(--petale)}
+.pap .eyebrow{color:var(--petale)}
+.pap p{max-width:30em;color:#D5C2C8}
+.pap svg.plume{position:absolute;right:-6%;top:-12%;width:62%;height:124%;fill:none;stroke-linecap:round;opacity:.28;pointer-events:none}
+.pap .plume .axe{stroke:var(--or)}.pap .plume .b{stroke:var(--petale);opacity:.9}.pap .plume .b.c2{stroke:#fff;opacity:.4}
+.formules{position:relative;border-top:1px solid rgba(244,221,216,.22)}
+.formules li{display:grid;grid-template-columns:1fr auto;gap:4px 20px;align-items:baseline;padding:20px 0;border-bottom:1px solid rgba(244,221,216,.22);transition:padding .35s var(--e)}
+.formules li:hover{padding-left:12px}
+.formules b{font-family:var(--serif);font-weight:300;font-size:clamp(1.35rem,2.2vw,1.8rem);color:var(--blanc);letter-spacing:-.01em}
+.formules span{grid-column:1;font-size:13.5px;color:#BFA9B1}
+.formules i{grid-row:1/3;grid-column:2;align-self:center;font-style:normal;font-family:var(--serif);font-size:clamp(1.7rem,2.8vw,2.3rem);color:var(--petale);font-weight:300}
+
+/* épilations */
+.calc{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(22px,4vw,54px);align-items:start}
+.zone{padding:22px 0;border-top:1px solid rgba(46,26,38,.14)}
+.zone:last-child{border-bottom:1px solid rgba(46,26,38,.14)}
+.zone h3{font-family:var(--sans);font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--prune);margin-bottom:14px}
+.zone div{display:flex;flex-wrap:wrap;gap:9px}
+.zone button{display:inline-flex;align-items:center;gap:10px;padding:11px 16px 11px 12px;border-radius:999px;border:1px solid rgba(46,26,38,.2);font-size:15px;transition:background .25s,border-color .25s,color .25s,transform .2s}
+.zone button::before{content:"";width:18px;height:18px;border-radius:50%;border:1px solid rgba(46,26,38,.35);background:transparent;transition:background .25s,border-color .25s,box-shadow .25s}
+.zone button b{font-weight:500;color:#6B5560;font-size:13.5px}
+.zone button:hover{border-color:var(--framboise);transform:translateY(-1px)}
+.zone button[aria-pressed="true"]{background:var(--poudre);border-color:var(--framboise)}
+.zone button[aria-pressed="true"]::before{background:var(--framboise);border-color:var(--framboise);box-shadow:inset 0 0 0 4px var(--poudre)}
+.ticket{position:sticky;top:96px;background:var(--blanc);border-radius:26px;padding:30px 30px 28px;box-shadow:0 40px 60px -48px rgba(46,26,38,.7);border:1px solid rgba(46,26,38,.08)}
+.ticket h3{font-size:1.7rem;font-weight:400;margin-bottom:6px}
+.ticket .vide{color:#6B5560;font-size:15px;padding:14px 0 6px}
+.ticket ul{margin-top:12px}
+.ticket li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px dashed rgba(46,26,38,.18);font-size:15px}
+.ticket li span:last-child{white-space:nowrap}
+.ticket li.f{color:var(--prune);font-weight:500}
+.ticket li.f small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--framboise)}
+.total{display:flex;align-items:flex-end;justify-content:space-between;margin:20px 0 6px}
+.total>span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#6B5560;font-weight:600}
+.total b{font-family:var(--serif);font-weight:300;font-size:3.3rem;line-height:.9;letter-spacing:-.03em}
+.total b small{font-size:1.3rem;margin-left:4px}
+.eco{min-height:22px;font-size:13.5px;color:var(--mousse);font-weight:500}
+.ticket .btn{width:100%;margin-top:18px}
+.ticket .note{margin-top:14px;font-size:12.5px;color:#7A6570;line-height:1.45}
+
+/* regard & maquillage */
+.duo{background:var(--lin)}
+.duo .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,5vw,80px)}
+.duo h2{font-size:clamp(1.9rem,3.6vw,2.9rem);margin:14px 0 24px}
+.liste li{display:flex;align-items:baseline;gap:12px;padding:15px 0;border-bottom:1px solid rgba(46,26,38,.14);font-size:1.02rem}
+.liste li::after{content:"";order:1;flex:1;border-bottom:1px dotted rgba(46,26,38,.35);transform:translateY(-4px)}
+.liste b{order:2;font-family:var(--serif);font-weight:400;font-size:1.3rem}
+
+/* mariée */
+.mariee .cartes{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:18px}
+.mar{border-radius:26px;padding:32px 30px;display:flex;flex-direction:column;min-height:330px;background:var(--blanc);border:1px solid rgba(46,26,38,.08);transition:transform .45s var(--e),box-shadow .45s var(--e)}
+.mar:hover{transform:translateY(-6px);box-shadow:0 34px 50px -40px rgba(46,26,38,.7)}
+.mar.une{background:linear-gradient(160deg,#F7E3DC,#EBC2C5)}
+.mar small{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--prune)}
+.mar h3{font-size:clamp(1.6rem,2.4vw,2.2rem);margin:14px 0 14px;font-weight:400}
+.mar ul{font-size:15px;color:#56404B}
+.mar ul li{padding-left:20px;position:relative;margin-bottom:6px}
+.mar ul li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:1px;background:var(--framboise)}
+.mar .prix{margin-top:auto;padding-top:22px;font-family:var(--serif);font-weight:300;font-size:3rem;line-height:1;letter-spacing:-.03em}
+.mar .prix small{font-size:1.25rem;margin-left:4px}
+
+/* galerie & avis : emplacements */
+.gal{padding-top:0}
+.tuiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tuile{min-width:0;aspect-ratio:3/4;border-radius:200px 200px 18px 18px;background:linear-gradient(170deg,#F5E2DA,#E7BEC0);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;color:rgba(46,26,38,.62);transition:transform .5s var(--e)}
+.tuile:nth-child(2n){margin-top:40px;background:linear-gradient(170deg,#E4EADF,#BFCDB9)}
+.tuile:hover{transform:translateY(-8px)}
+.tuile svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.tuile b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.3rem;color:var(--encre)}
+.tuile small{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase}
+.avis{margin-top:34px;border:1px dashed rgba(46,26,38,.3);border-radius:22px;padding:26px 28px;display:flex;align-items:center;gap:20px;color:#56404B;font-size:15px}
+.avis b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.5rem;color:var(--encre);white-space:nowrap}
+
+/* étapes */
+.etapes{background:var(--blanc);border-top:1px solid rgba(46,26,38,.08)}
+.pas{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,4vw,56px);counter-reset:pas}
+.pas li{counter-increment:pas;padding-top:22px;border-top:1px solid rgba(46,26,38,.2)}
+.pas li::before{content:"0" counter(pas);font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--framboise)}
+.pas h3{font-size:1.75rem;font-weight:400;margin:10px 0 8px}
+.pas p{font-size:15.5px;color:#56404B}
+
+/* réserver */
+.reserver{background:linear-gradient(165deg,#F7E3DC 0,#EDC6C8 60%,#E2AEB7 100%);text-align:center;position:relative;overflow:hidden}
+.reserver h2{font-size:clamp(2.5rem,6.4vw,5.2rem);margin:18px auto 20px;max-width:13em}
+.reserver h2 em{color:var(--prune)}
+.reserver p{max-width:32em;margin:0 auto;color:#4D3541}
+.reserver .cta{justify-content:center}
+.secteur{display:inline-block;margin-top:30px;padding:10px 18px;border:1px dashed rgba(46,26,38,.4);border-radius:999px;font-size:13px;color:#4D3541}
+
+footer{background:var(--aubergine);color:#BFA9B1;font-size:13.5px;padding:34px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px}
+footer b{color:var(--blanc);font-weight:500}
+footer a{text-decoration:underline;text-underline-offset:3px}
+
+/* barre mobile */
+.barre{display:none}
+
+.fige *{animation:none!important;transition:none!important}
+.fige .plume .b,.fige .plume .axe{stroke-dashoffset:0}
+.fige .rv{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .plume .b,.plume .axe{stroke-dashoffset:0}
+  .rv{opacity:1;transform:none}
+}
+
+@media (max-width:980px){
+  .links{display:none}
+  .hero .wrap{grid-template-columns:1fr}
+  .art{justify-self:center;max-width:400px;order:-1;aspect-ratio:1/1.05}
+  .puce.p1{left:-6px}.puce.p2{right:-6px}
+  .soins{grid-template-columns:repeat(2,1fr)}
+  .pap .wrap,.calc,.duo .wrap{grid-template-columns:1fr}
+  .pap svg.plume{width:110%;right:-40%;opacity:.16}
+  .ticket{position:static}
+  .mariee .cartes{grid-template-columns:1fr 1fr}
+  .mar.une{grid-column:1/-1;min-height:0}
+  .tuiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tete{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .nav .wrap{height:60px}
+  .nav .btn{display:none}
+  .brand em{font-size:26px}
+  .hero{padding-top:22px}
+  .art{max-width:290px}
+  .puce{padding:9px 12px;font-size:12px}
+  .puce b{font-size:1rem}
+  .puce.p1{left:-14px;top:16%}.puce.p2{right:-14px;bottom:9%}
+  .hero h1{margin:16px 0 18px}
+  .cta .btn{flex:1 1 100%}
+  .faits{grid-template-columns:1fr 1fr;gap:16px 20px;margin-top:32px}
+  .durees{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(var(--pad)*-1);padding:2px var(--pad) 8px;scrollbar-width:none}
+  .durees::-webkit-scrollbar{display:none}
+  .durees button{flex:none}
+  .soins{grid-template-columns:1fr;gap:12px}
+  .soin{min-height:0;padding:22px 20px 18px}
+  .zone button{padding:10px 14px 10px 10px;font-size:14.5px}
+  .ticket{padding:24px 20px;border-radius:22px}
+  .mariee .cartes{grid-template-columns:1fr}
+  .mar{min-height:0;padding:26px 22px}
+  .tuile:nth-child(2n){margin-top:26px}
+  .tuile b{font-size:1.1rem}
+  .avis{flex-direction:column;align-items:flex-start;gap:8px;padding:22px 20px}
+  .pas{grid-template-columns:1fr}
+  footer{padding-bottom:96px}
+  .barre{display:grid;grid-template-columns:1fr 1fr 1.3fr;position:fixed;left:10px;right:10px;bottom:10px;z-index:50;background:rgba(46,26,38,.96);border-radius:999px;padding:6px;box-shadow:0 18px 34px -16px rgba(46,26,38,.8)}
+  .barre a{display:flex;align-items:center;justify-content:center;height:44px;border-radius:999px;color:#EBDCE0;font-size:14px;font-weight:500}
+  .barre a.go{background:var(--framboise);color:#fff}
+}
+</style>
+</head>
+<body>
+<div class="demo"><b>Aperçu préparé pour Charlotte Esthétique</b> · maquette : photos et textes à remplacer par les vôtres</div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#haut" aria-label="Charlotte Esthétique, haut de page"><em>Charlotte</em><span>Esthétique</span></a>
+    <nav class="links" aria-label="Sections">
+      <a href="#soins">Soins</a>
+      <a href="#papouilles">Soin Papouilles</a>
+      <a href="#epilations">Épilations</a>
+      <a href="#maquillage">Maquillage</a>
+      <a href="#mariee">Future mariée</a>
+    </nav>
+    <a class="btn full" href="https://ig.me/m/charlotte.esthetique.60" target="_blank" rel="noopener">Prendre rendez-vous</a>
+  </div>
+</header>
+
+<main id="haut">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rv">Esthéticienne à domicile · Oise</span>
+      <h1 class="rv" style="--t:.06s">L’institut vient <em>jusqu’à vous.</em></h1>
+      <p class="lead rv" style="--t:.12s">Soins du visage et du corps, soins énergétiques, massages, épilations et maquillages : Charlotte se déplace chez vous, dans l’Oise.</p>
+      <div class="cta rv" style="--t:.18s">
+        <a class="btn full" href="https://ig.me/m/charlotte.esthetique.60" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-5A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+          Prendre rendez-vous
+        </a>
+        <a class="btn line" href="#soins">Voir les soins et les tarifs</a>
+      </div>
+      <ul class="faits rv" style="--t:.24s">
+        <li><b>À domicile</b>le soin se fait chez vous</li>
+        <li><b>Cire tiède</b>épilations sans bandes</li>
+        <li><b>Mariées &amp; invitées</b>essai et maquillage du jour J</li>
+      </ul>
+    </div>
+
+    <div class="art rv" style="--t:.1s" aria-hidden="true">
+      <div class="arche"></div>
+      <svg class="plume" id="plumeHero" viewBox="0 0 520 640"></svg>
+      <div class="puce p1"><small>Nouveauté</small><b>Soin Papouilles</b>dès 20 €</div>
+      <div class="puce p2"><small>Soin signature</small><b>Kobido · 1 h 30</b>85 €</div>
+    </div>
+  </div>
+</section>
+
+<section class="temps" id="soins">
+  <div class="wrap">
+    <div class="tete">
+      <div>
+        <span class="eyebrow rv">Les soins</span>
+        <h2 class="rv" style="--t:.06s">Combien de temps <em>avez-vous ?</em></h2>
+      </div>
+      <p class="rv" style="--t:.12s">Choisissez une durée : voici les soins de la carte qui tiennent dans ce moment, avec leur tarif.</p>
+    </div>
+    <div class="durees rv" id="durees" role="tablist" aria-label="Durée du soin"></div>
+    <div class="soins" id="liste" aria-live="polite"></div>
+    <p class="compte" id="compte"></p>
+  </div>
+</section>
+
+<section class="pap" id="papouilles">
+  <svg class="plume" id="plumePap" viewBox="0 0 520 640" aria-hidden="true"></svg>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rv">Nouveauté</span>
+      <h2 class="rv" style="--t:.06s">Le Soin <em>Papouilles</em></h2>
+      <p class="rv" style="--t:.12s">Un soin sensoriel de douceur et de lâcher-prise. Plumes, pinceaux et instruments délicats se succèdent pour des sensations légères et inattendues : fermez les yeux, et laissez-vous papouiller.</p>
+      <div class="cta rv" style="--t:.18s">
+        <a class="btn pale" href="https://ig.me/m/charlotte.esthetique.60" target="_blank" rel="noopener">Réserver un Soin Papouilles</a>
+      </div>
+    </div>
+    <ul class="formules rv" style="--t:.1s">
+      <li><b>Séance découverte</b><span>15 minutes, suivie d’une prestation</span><i>20 €</i></li>
+      <li><b>Soin Papouilles</b><span>30 minutes</span><i>30 €</i></li>
+      <li><b>Soin Papouilles</b><span>45 minutes</span><i>45 €</i></li>
+      <li><b>Mix Massage &amp; Soin Papouilles</b><span>1 heure</span><i>75 €</i></li>
+    </ul>
+  </div>
+</section>
+
+<section id="epilations">
+  <div class="wrap">
+    <div class="tete">
+      <div>
+        <span class="eyebrow rv">Épilations · cire tiède sans bandes</span>
+        <h2 class="rv" style="--t:.06s">Cochez vos zones, <em>le forfait se calcule seul.</em></h2>
+      </div>
+      <p class="rv" style="--t:.12s">Dès qu’un forfait de la carte correspond à votre choix, il est appliqué à la place des tarifs à l’unité.</p>
+    </div>
+    <div class="calc">
+      <div class="rv" id="zones"></div>
+      <aside class="ticket rv" style="--t:.1s" aria-live="polite">
+        <h3>Votre épilation</h3>
+        <p class="vide" id="vide">Cochez une ou plusieurs zones pour voir le tarif.</p>
+        <ul id="lignes"></ul>
+        <div class="total"><span>Total</span><b><span id="tot">0</span><small>€</small></b></div>
+        <p class="eco" id="eco"></p>
+        <a class="btn full" href="https://ig.me/m/charlotte.esthetique.60" target="_blank" rel="noopener">Réserver ces épilations</a>
+        <p class="note">Total indicatif, calculé d’après la carte des tarifs.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="duo" id="maquillage">
+  <div class="wrap">
+    <div class="rv">
+      <span class="eyebrow">Les mises en beauté</span>
+      <h2>Le regard, <em>souligné.</em></h2>
+      <ul class="liste">
+        <li>Teinture des cils<b>18 €</b></li>
+        <li>Teinture des sourcils<b>15 €</b></li>
+        <li>Rehaussement des cils<b>45 €</b></li>
+        <li>Rehaussement et teinture des cils<b>58 €</b></li>
+      </ul>
+    </div>
+    <div class="rv" style="--t:.1s">
+      <span class="eyebrow">Les maquillages</span>
+      <h2>Du jour <em>au soir.</em></h2>
+      <ul class="liste">
+        <li>Maquillage jour<b>50 €</b></li>
+        <li>Maquillage soir<b>55 €</b></li>
+        <li>Cours d’auto-maquillage<b>60 €</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="mariee" id="mariee">
+  <div class="wrap">
+    <div class="tete">
+      <div>
+        <span class="eyebrow rv">Pour la future mariée</span>
+        <h2 class="rv" style="--t:.06s">Le jour J, <em>sans vous déplacer.</em></h2>
+      </div>
+      <p class="rv" style="--t:.12s">Un essai avant le mariage, puis le maquillage le jour même. Vos invitées peuvent être maquillées aussi.</p>
+    </div>
+    <div class="cartes">
+      <article class="mar une rv">
+        <small>La formule complète</small>
+        <h3>Soin Kobido, essai <em>et jour J</em></h3>
+        <ul><li>Soin Kobido de 1 h 30</li><li>Essai maquillage</li><li>Maquillage pour le jour J</li></ul>
+        <p class="prix">235<small>€</small></p>
+      </article>
+      <article class="mar rv" style="--t:.08s">
+        <small>La mariée</small>
+        <h3>Essai et jour J</h3>
+        <ul><li>Essai maquillage</li><li>Maquillage pour le jour J</li></ul>
+        <p class="prix">155<small>€</small></p>
+      </article>
+      <article class="mar rv" style="--t:.16s">
+        <small>Les invitées</small>
+        <h3>Maquillage des invités</h3>
+        <ul><li>Pour celles qui vous entourent ce jour-là</li></ul>
+        <p class="prix">55<small>€</small></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="gal" id="photos">
+  <div class="wrap">
+    <div class="tete">
+      <div>
+        <span class="eyebrow rv">En images</span>
+        <h2 class="rv" style="--t:.06s">Vos réalisations, <em>ici.</em></h2>
+      </div>
+      <p class="rv" style="--t:.12s">Emplacements prévus pour vos photos : je n’ai repris aucune image de votre compte.</p>
+    </div>
+    <div class="tuiles">
+      <figure class="tuile rv"><svg viewBox="0 0 32 32"><rect x="4" y="8" width="24" height="18" rx="3"/><circle cx="16" cy="17" r="5"/><path d="M11 8l2-3h6l2 3"/></svg><b>Maquillage mariée</b><small>votre photo ici</small></figure>
+      <figure class="tuile rv" style="--t:.08s"><svg viewBox="0 0 32 32"><rect x="4" y="8" width="24" height="18" rx="3"/><circle cx="16" cy="17" r="5"/><path d="M11 8l2-3h6l2 3"/></svg><b>Maquillage soirée</b><small>votre photo ici</small></figure>
+      <figure class="tuile rv" style="--t:.16s"><svg viewBox="0 0 32 32"><rect x="4" y="8" width="24" height="18" rx="3"/><circle cx="16" cy="17" r="5"/><path d="M11 8l2-3h6l2 3"/></svg><b>Soin Papouilles</b><small>votre photo ici</small></figure>
+      <figure class="tuile rv" style="--t:.24s"><svg viewBox="0 0 32 32"><rect x="4" y="8" width="24" height="18" rx="3"/><circle cx="16" cy="17" r="5"/><path d="M11 8l2-3h6l2 3"/></svg><b>Soin du visage</b><small>votre photo ici</small></figure>
+    </div>
+    <div class="avis rv"><b>Vos avis clientes</b><span>Emplacement prévu pour trois avis de vos clientes, avec leur prénom. Rien n’est inventé ici : vous me les donnez, je les place.</span></div>
+  </div>
+</section>
+
+<section class="etapes">
+  <div class="wrap">
+    <div class="tete">
+      <div>
+        <span class="eyebrow rv">Comment ça se passe</span>
+        <h2 class="rv" style="--t:.06s">Trois étapes, <em>depuis votre canapé.</em></h2>
+      </div>
+    </div>
+    <ol class="pas">
+      <li class="rv"><h3>Vous choisissez</h3><p>Un soin, une épilation, un maquillage : tout est sur cette page, avec la durée et le tarif.</p></li>
+      <li class="rv" style="--t:.08s"><h3>Vous écrivez à Charlotte</h3><p>Un message sur Instagram suffit pour convenir du jour et de l’heure.</p></li>
+      <li class="rv" style="--t:.16s"><h3>Elle vient chez vous</h3><p>Le soin se fait à domicile : pas de trajet, pas de salle d’attente.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="reserver" id="reserver">
+  <div class="wrap">
+    <span class="eyebrow rv">Réserver</span>
+    <h2 class="rv" style="--t:.06s">On fixe <em>votre moment ?</em></h2>
+    <p class="rv" style="--t:.12s">Écrivez à Charlotte en indiquant le soin souhaité et vos disponibilités : elle vous répond pour convenir du rendez-vous.</p>
+    <div class="cta rv" style="--t:.18s">
+      <a class="btn full" href="https://ig.me/m/charlotte.esthetique.60" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-5A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+        Écrire à Charlotte sur Instagram
+      </a>
+      <a class="btn line" href="https://www.instagram.com/charlotte.esthetique.60/" target="_blank" rel="noopener">@charlotte.esthetique.60</a>
+    </div>
+    <span class="secteur rv" style="--t:.24s">Secteur : Oise (60) · vos communes desservies à indiquer ici</span>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><b>Charlotte Esthétique</b> · Esthéticienne à domicile · Oise (60)</span>
+    <span>© <span id="an"></span> · Aperçu réalisé par Julien · <a href="https://www.instagram.com/julien.sitesweb/" target="_blank" rel="noopener">@julien.sitesweb</a></span>
+  </div>
+</footer>
+
+<nav class="barre" aria-label="Accès rapide">
+  <a href="#soins">Soins</a>
+  <a href="#epilations">Épilations</a>
+  <a class="go" href="https://ig.me/m/charlotte.esthetique.60" target="_blank" rel="noopener">Rendez-vous</a>
+</nav>
+
+<script>
+(function(){
+  var root=document.documentElement, q=location.search, fige=/shot/.test(q);
+  if(fige)root.classList.add('fige');
+  document.getElementById('an').textContent=new Date().getFullYear();
+
+  /* nav */
+  var nav=document.getElementById('nav');
+  function sc(){nav.classList.toggle('on',scrollY>12)}
+  addEventListener('scroll',sc,{passive:true});sc();
+
+  /* apparitions */
+  var els=[].slice.call(document.querySelectorAll('.rv'));
+  if(fige||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches){els.forEach(function(e){e.classList.add('in')})}
+  else{var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});els.forEach(function(e){io.observe(e)})}
+
+  /* plume : une tige courbe et des barbes générées de chaque côté */
+  var NS='http://www.w3.org/2000/svg';
+  function plume(svg,o){
+    function el(d,c,delay){var p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('class',c);p.setAttribute('pathLength','1');p.style.setProperty('--d',delay+'ms');svg.appendChild(p)}
+    el('M'+o.x0+' '+o.y0+'Q'+o.cx+' '+o.cy+' '+o.x1+' '+o.y1,'axe',0);
+    for(var i=0;i<o.n;i++){
+      var t=.17+.81*(i/(o.n-1)), u=1-t;
+      var x=u*u*o.x0+2*u*t*o.cx+t*t*o.x1, y=u*u*o.y0+2*u*t*o.cy+t*t*o.y1;
+      var dx=2*u*(o.cx-o.x0)+2*t*(o.x1-o.cx), dy=2*u*(o.cy-o.y0)+2*t*(o.y1-o.cy), m=Math.sqrt(dx*dx+dy*dy);
+      var tx=dx/m, ty=dy/m, nx=-ty, ny=tx;
+      var s=(t-.17)/.81, L=o.len*Math.pow(Math.sin(Math.PI*(.06+.94*s)),.55)*(.9+.1*((i*7)%5)/4);
+      for(var k=-1;k<=1;k+=2){
+        var a=.62, ex=x+(nx*k*Math.cos(a)+tx*Math.sin(a))*L, ey=y+(ny*k*Math.cos(a)+ty*Math.sin(a))*L;
+        var qx=x+nx*k*L*.5+tx*L*.06, qy=y+ny*k*L*.5+ty*L*.06;
+        el('M'+x.toFixed(1)+' '+y.toFixed(1)+'Q'+qx.toFixed(1)+' '+qy.toFixed(1)+' '+ex.toFixed(1)+' '+ey.toFixed(1),'b'+((i+(k>0?1:0))%3===0?' c2':''),250+i*16);
+      }
+    }
+    if(o.perle){var c=document.createElementNS(NS,'circle');c.setAttribute('cx',o.x0);c.setAttribute('cy',o.y0);c.setAttribute('r',9);c.setAttribute('class','perle');svg.appendChild(c)}
+  }
+  plume(document.getElementById('plumeHero'),{x0:150,y0:575,cx:175,cy:270,x1:385,y1:70,n:54,len:104,perle:true});
+  plume(document.getElementById('plumePap'),{x0:120,y0:610,cx:170,cy:260,x1:420,y1:40,n:60,len:120});
+
+  /* soins selon la durée (carte des tarifs) */
+  var S=[
+    {d:15,c:'Soin Papouilles',n:'Séance découverte',p:20,t:'Plumes, pinceaux et instruments délicats, pour découvrir. À faire suivre d’une prestation.'},
+    {d:15,c:'Soin énergétique',n:'Access Bars enfant',p:15,t:'Le touché crânien Access Bars, en format court pour les enfants.'},
+    {d:30,c:'Soin Papouilles',n:'Soin Papouilles',p:30,t:'Une demi-heure de sensations douces et légères, pour lâcher prise.'},
+    {d:30,c:'Soin du corps',n:'Gommage corps et visage',p:35,t:'La peau lissée et adoucie, du visage au corps.'},
+    {d:45,c:'Soin Papouilles',n:'Soin Papouilles',p:45,t:'Le soin sensoriel en version longue : plumes, pinceaux et douceur.'},
+    {d:60,c:'Soin énergétique',n:'Access Bars',p:60,t:'Touché crânien basé sur une méthode de libération des émotions : concentration, apaisement, stress…'},
+    {d:60,c:'Soin du visage',n:'Soin Nettoyant',p:55,t:'Un moment de détente : le soin purifie la peau et lui redonne éclat et fraîcheur.'},
+    {d:60,c:'Soin du visage',n:'Modelage anti-âge aux Gua-Sha',p:65,t:'Technique manuelle traditionnelle pour raffermir, drainer, tonifier et lisser les traits.'},
+    {d:60,c:'Soin du corps',n:'Massage corps',p:65,t:'Une heure de massage, chez vous.'},
+    {d:60,c:'Soin Papouilles',n:'Mix Massage & Soin Papouilles',p:75,t:'Le massage et le soin sensoriel réunis en une heure.'},
+    {d:90,c:'Soin énergétique',n:'Facelift',p:70,t:'Lifting facial énergétique, visage et décolleté : les bienfaits sont ressentis sur tout le corps.'},
+    {d:90,c:'Soin du visage',n:'Soin Kobido',p:85,t:'Soin anti-âge japonais qui repulpe, draine et lifte, avec un massage relaxant des bras, des mains, des jambes, des pieds et du dos.'},
+    {d:90,c:'Soin du corps',n:'Gommage corps et visage + Massage corps',p:97,t:'Le gommage, puis le massage du corps.'},
+    {d:120,c:'Soin du corps',n:'Cérémonial Gourmandise',p:115,t:'Gommage, enveloppement et massage, aux parfums délicieusement sucrés.'},
+    {d:120,c:'Soin du corps',n:'Cérémonial Archipel',p:115,t:'Gommage, enveloppement et massage, aux parfums frais des îles.'}
+  ];
+  var DU=[[15,'15 min'],[30,'30 min'],[45,'45 min'],[60,'1 h'],[90,'1 h 30'],[120,'2 h']];
+  var durees=document.getElementById('durees'), liste=document.getElementById('liste'), compte=document.getElementById('compte'), cur=0;
+  function esc(s){return s.replace(/&/g,'&amp;')}
+  function montre(d){
+    if(d===cur)return;cur=d;
+    [].forEach.call(durees.children,function(b){var on=+b.dataset.d===d;b.setAttribute('aria-selected',on?'true':'false');b.tabIndex=on?0:-1});
+    var l=S.filter(function(s){return s.d===d}), lib=DU.filter(function(x){return x[0]===d})[0][1];
+    liste.innerHTML=l.map(function(s,i){
+      return '<article class="soin" style="--d:'+(i*70)+'ms"><span class="cat">'+s.c+'</span><h3>'+esc(s.n)+'</h3><p>'+s.t+'</p>'+
+             '<div class="bas"><div><p class="prix">'+s.p+'<small>€</small></p><span class="dur">'+lib+'</span></div>'+
+             '<a href="https://ig.me/m/charlotte.esthetique.60" target="_blank" rel="noopener">Réserver</a></div></article>';
+    }).join('');
+    compte.textContent=l.length+(l.length>1?' soins':' soin')+' de '+lib+' sur la carte.';
+  }
+  DU.forEach(function(x,i){
+    var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.dataset.d=x[0];b.textContent=x[1];
+    b.addEventListener('click',function(){montre(x[0])});
+    b.addEventListener('keydown',function(e){var k=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(k){e.preventDefault();var j=(i+k+DU.length)%DU.length;montre(DU[j][0]);durees.children[j].focus()}});
+    durees.appendChild(b);
+  });
+  var mt=/t=(\d+)/.exec(q);montre(mt&&DU.some(function(x){return x[0]===+mt[1]})?+mt[1]:60);
+
+  /* épilations : tarifs à l'unité et forfaits de la carte */
+  var Z=[
+    ['Visage',[['sourcils','Sourcils',10],['levres','Lèvres',9],['menton','Menton',9]]],
+    ['Haut du corps',[['aisselles','Aisselles',11],['bras','Bras',16]]],
+    ['Maillot',[['m1','Maillot simple',13],['m2','Maillot échancré',18],['m3','Maillot intégral',23]]],
+    ['Jambes',[['cuisses','Cuisses',21],['demi','Demi-jambes',18],['jambes','Jambes complètes',28]]]
+  ];
+  var EX={m1:['m2','m3'],m2:['m1','m3'],m3:['m1','m2'],jambes:['cuisses','demi'],cuisses:['jambes'],demi:['jambes']};
+  var PRIX={},NOM={},sel={};
+  var zones=document.getElementById('zones');
+  Z.forEach(function(g){
+    var z=document.createElement('div');z.className='zone';z.innerHTML='<h3>'+g[0]+'</h3>';var d=document.createElement('div');
+    g[1].forEach(function(it){
+      PRIX[it[0]]=it[2];NOM[it[0]]=it[1];
+      var b=document.createElement('button');b.type='button';b.id='z-'+it[0];b.setAttribute('aria-pressed','false');
+      b.innerHTML=it[1]+' <b>'+it[2]+' €</b>';
+      b.addEventListener('click',function(){
+        sel[it[0]]=!sel[it[0]];
+        if(sel[it[0]])(EX[it[0]]||[]).forEach(function(k){sel[k]=false});
+        calc();
+      });
+      d.appendChild(b);
+    });
+    z.appendChild(d);zones.appendChild(z);
+  });
+  var FM={demi:{m1:39,m2:44,m3:49},jambes:{m1:49,m2:54,m3:59}};
+  function calc(){
+    var rest={},k,lignes=[],tot=0,brut=0;
+    for(k in PRIX){document.getElementById('z-'+k).setAttribute('aria-pressed',sel[k]?'true':'false');if(sel[k]){rest[k]=1;brut+=PRIX[k]}}
+    if(rest.sourcils&&rest.levres&&rest.menton){lignes.push(['Sourcils, lèvres, menton',25,1]);delete rest.sourcils;delete rest.levres;delete rest.menton}
+    else if(rest.sourcils&&rest.levres){lignes.push(['Sourcils, lèvres',16,1]);delete rest.sourcils;delete rest.levres}
+    var j=rest.jambes?'jambes':rest.demi?'demi':null, m=rest.m1?'m1':rest.m2?'m2':rest.m3?'m3':null;
+    if(j&&m&&rest.aisselles){lignes.push([NOM[j]+', aisselles, '+NOM[m].toLowerCase(),FM[j][m],1]);delete rest[j];delete rest[m];delete rest.aisselles}
+    for(k in PRIX){if(rest[k])lignes.push([NOM[k],PRIX[k],0])}
+    lignes.forEach(function(l){tot+=l[1]});
+    document.getElementById('vide').style.display=lignes.length?'none':'';
+    document.getElementById('lignes').innerHTML=lignes.map(function(l){return '<li'+(l[2]?' class="f"':'')+'><span>'+(l[2]?'<small>Forfait</small>':'')+l[0]+'</span><span>'+l[1]+' €</span></li>'}).join('');
+    document.getElementById('tot').textContent=tot;
+    document.getElementById('eco').textContent=brut>tot?'Forfait appliqué : '+(brut-tot)+' € de moins qu’à l’unité ('+brut+' €).':'';
+  }
+  if(!/vide/.test(q)){sel.demi=sel.aisselles=sel.m1=true}
+  calc();
+})();
+</script>
+</body>
+</html>
